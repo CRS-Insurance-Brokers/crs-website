@@ -78,7 +78,126 @@ export function NewsStrip() {
         </Reveal>
 
         <div className="grid grid-cols-1 md:grid-cols-3 gap-3 md:gap-4">
-          {/* CRS 100m Sprint card — newest. Still taken from the LinkedIn video, 5 Nov 2026 */}
+          {/* Santa's grotto card — newest. Links to the LinkedIn video, 1 Dec 2026 */}
+          <Reveal>
+            <a
+              href="https://www.linkedin.com/posts/christmasatcrs-teamcrs-festivefun-ugcPost-7533550885344387072-g-K_/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="group relative flex flex-col h-full bg-m-ink-2 transition-colors duration-300 hover:bg-m-ink-3"
+              style={{ border: "1px solid rgba(255,255,255,0.08)" }}
+            >
+              <div
+                className="relative aspect-[16/9] overflow-hidden"
+                style={{ borderBottom: "1px solid rgba(255,255,255,0.08)" }}
+              >
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img
+                  src="/news/santa-grotto.jpg"
+                  alt="Santa and his elf in the CRS office grotto"
+                  className="absolute inset-0 w-full h-full object-cover"
+                  style={{ objectPosition: "center 26%" }}
+                  loading="lazy"
+                  decoding="async"
+                />
+              </div>
+              <div className="p-7 md:p-8 flex flex-col gap-5 flex-1">
+                <div className="font-semibold flex flex-wrap items-center justify-between gap-x-3 gap-y-1 text-[12px] tracking-[0.01em] text-m-bone/60 tnum">
+                  <span className="text-m-coral/80">Team News</span>
+                  <span>1 Dec 2026</span>
+                </div>
+                <h2 className="font-display text-[21px] md:text-[23px] leading-[1.12] tracking-[-0.015em] text-white group-hover:text-m-bone/90 transition-colors duration-300">
+                  Santa has moved into the office
+                </h2>
+                <p className="text-[13.5px] leading-[1.7] text-m-bone/55 flex-1">
+                  Santa and his elf have set up a grotto at CRS for December. Each week they pull names out of a hat, and the winners pick an envelope with a prize inside.
+                </p>
+                <span className="font-semibold text-[13px] tracking-[0.01em] text-m-bone/65 group-hover:text-white transition-colors duration-300">
+                  Watch the video on LinkedIn →
+                </span>
+              </div>
+            </a>
+          </Reveal>
+          {/* Will Overall work experience card — links to the LinkedIn article, 19 Nov 2026 */}
+          <Reveal delay={60}>
+            <a
+              href="https://www.linkedin.com/pulse/when-work-experience-works-both-ways-crs-insurance-brokers-k82tc/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="group relative flex flex-col h-full bg-m-ink-2 transition-colors duration-300 hover:bg-m-ink-3"
+              style={{ border: "1px solid rgba(255,255,255,0.08)" }}
+            >
+              <div
+                className="relative aspect-[16/9] overflow-hidden"
+                style={{ borderBottom: "1px solid rgba(255,255,255,0.08)" }}
+              >
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img
+                  src="/news/will-overall.jpg"
+                  alt="Will Overall in front of the CRS sign at the Lutterworth office"
+                  className="absolute inset-0 w-full h-full object-cover"
+                  style={{ objectPosition: "center 20%" }}
+                  loading="lazy"
+                  decoding="async"
+                />
+              </div>
+              <div className="p-7 md:p-8 flex flex-col gap-5 flex-1">
+                <div className="font-semibold flex flex-wrap items-center justify-between gap-x-3 gap-y-1 text-[12px] tracking-[0.01em] text-m-bone/60 tnum">
+                  <span className="text-m-coral/80">Team News</span>
+                  <span>19 Nov 2026</span>
+                </div>
+                <h2 className="font-display text-[21px] md:text-[23px] leading-[1.12] tracking-[-0.015em] text-white group-hover:text-m-bone/90 transition-colors duration-300">
+                  Three weeks with Will
+                </h2>
+                <p className="text-[13.5px] leading-[1.7] text-m-bone/55 flex-1">
+                  Will Overall, a computer science graduate, spent three weeks with us. He mapped our clients and prospects around Lutterworth and tested the claims app we&rsquo;re getting ready to launch. Thanks, Will.
+                </p>
+                <span className="font-semibold text-[13px] tracking-[0.01em] text-m-bone/65 group-hover:text-white transition-colors duration-300">
+                  Read the article on LinkedIn →
+                </span>
+              </div>
+            </a>
+          </Reveal>
+          {/* Grange Park Rangers U9s card — back-of-team photo only, no faces. 17 Nov 2026 */}
+          <Reveal delay={120}>
+            <a
+              href="https://www.linkedin.com/posts/grangeparkrangers-youthfootball-proudsponsors-ugcPost-7528435762007080960-NBRB/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="group relative flex flex-col h-full bg-m-ink-2 transition-colors duration-300 hover:bg-m-ink-3"
+              style={{ border: "1px solid rgba(255,255,255,0.08)" }}
+            >
+              <div
+                className="relative aspect-[16/9] overflow-hidden"
+                style={{ borderBottom: "1px solid rgba(255,255,255,0.08)" }}
+              >
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img
+                  src="/news/grange-park-rangers.jpg"
+                  alt="Grange Park Rangers Under 9s in CRS jackets, seen from behind the goal on a foggy morning"
+                  className="absolute inset-0 w-full h-full object-cover object-center"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </div>
+              <div className="p-7 md:p-8 flex flex-col gap-5 flex-1">
+                <div className="font-semibold flex flex-wrap items-center justify-between gap-x-3 gap-y-1 text-[12px] tracking-[0.01em] text-m-bone/60 tnum">
+                  <span className="text-m-coral/80">Community</span>
+                  <span>17 Nov 2026</span>
+                </div>
+                <h2 className="font-display text-[21px] md:text-[23px] leading-[1.12] tracking-[-0.015em] text-white group-hover:text-m-bone/90 transition-colors duration-300">
+                  Grange Park Rangers in the fog
+                </h2>
+                <p className="text-[13.5px] leading-[1.7] text-m-bone/55 flex-1">
+                  CRS sponsors the Grange Park Rangers Under 9s. They still looked the part in their CRS jackets, fog and all.
+                </p>
+                <span className="font-semibold text-[13px] tracking-[0.01em] text-m-bone/65 group-hover:text-white transition-colors duration-300">
+                  See the photos on LinkedIn →
+                </span>
+              </div>
+            </a>
+          </Reveal>
+          {/* CRS 100m Sprint card. Still taken from the LinkedIn video, 5 Nov 2026 */}
           <Reveal>
             <div
               className="relative flex flex-col h-full bg-m-ink-2"
@@ -246,40 +365,6 @@ export function NewsStrip() {
             </div>
           </Reveal>
           */}
-          {/* Chloe Sharman welcome card */}
-          <Reveal>
-            <div
-              className="relative flex flex-col h-full bg-m-ink-2"
-              style={{ border: "1px solid rgba(255,255,255,0.08)" }}
-            >
-              <div
-                className="relative aspect-[16/9] overflow-hidden"
-                style={{ borderBottom: "1px solid rgba(255,255,255,0.08)" }}
-              >
-                {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img
-                  src="/news/Chloe.jpg"
-                  alt="Chloe Sharman, Renewals Executive at CRS Insurance Brokers"
-                  className="absolute inset-0 w-full h-full object-cover"
-                  style={{ objectPosition: "center 25%" }}
-                  loading="lazy"
-                  decoding="async"
-                />
-              </div>
-              <div className="p-7 md:p-8 flex flex-col gap-5 flex-1">
-                <div className="font-semibold flex flex-wrap items-center justify-between gap-x-3 gap-y-1 text-[12px] tracking-[0.01em] text-m-bone/60 tnum">
-                  <span className="text-m-coral/80">Team News</span>
-                  <span>1 Sep 2026</span>
-                </div>
-                <h2 className="font-display text-[21px] md:text-[23px] leading-[1.12] tracking-[-0.015em] text-white">
-                  Welcome to the team, Chloe
-                </h2>
-                <p className="text-[13.5px] leading-[1.7] text-m-bone/55 flex-1">
-                  Chloe Sharman joins CRS as a Renewals Executive. She served in the Army before moving back into insurance. Welcome, Chloe.
-                </p>
-              </div>
-            </div>
-          </Reveal>
           {/* Lutterworth charity golf day card */}
           <Reveal delay={60}>
             <div
