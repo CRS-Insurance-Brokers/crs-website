@@ -6,7 +6,7 @@ import { NewsStrip } from "../components/NewsStrip";
 export const metadata: Metadata = {
   title: "News",
   description:
-    "The latest news from CRS Insurance Brokers. Team updates, sponsorships, and company news.",
+    "News from CRS Insurance Brokers in Lutterworth: new starters and exam passes, client reviews, and the local clubs and construction charities we support.",
   alternates: { canonical: "/news" },
 };
 

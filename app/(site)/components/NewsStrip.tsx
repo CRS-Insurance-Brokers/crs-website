@@ -78,8 +78,203 @@ export function NewsStrip() {
         </Reveal>
 
         <div className="grid grid-cols-1 md:grid-cols-3 gap-3 md:gap-4">
-          {/* Santa's grotto card — newest. Links to the LinkedIn video, 1 Dec 2026 */}
+          {/* Libby Otway first exam card. Newest. Photo from the LinkedIn post, 14 Dec 2026 */}
           <Reveal>
+            <a
+              href="https://www.linkedin.com/posts/teamcrs-apprenticesuccess-futurestars-share-7538172933203070976-0kW-/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="group relative flex flex-col h-full bg-m-ink-2 transition-colors duration-300 hover:bg-m-ink-3"
+              style={{ border: "1px solid rgba(255,255,255,0.08)" }}
+            >
+              <div
+                className="relative aspect-[16/9] overflow-hidden"
+                style={{ borderBottom: "1px solid rgba(255,255,255,0.08)" }}
+              >
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img
+                  src="/news/libby-otway-first-exam.jpg"
+                  alt="Libby Otway celebrating her exam pass in front of the CRS sign at the Lutterworth office"
+                  className="absolute inset-0 w-full h-full object-cover object-center"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </div>
+              <div className="p-7 md:p-8 flex flex-col gap-5 flex-1">
+                <div className="font-semibold flex flex-wrap items-center justify-between gap-x-3 gap-y-1 text-[12px] tracking-[0.01em] text-m-bone/60 tnum">
+                  <span className="text-m-coral/80">Team News</span>
+                  <span>14 Dec 2026</span>
+                </div>
+                <h2 className="font-display text-[21px] md:text-[23px] leading-[1.12] tracking-[-0.015em] text-white group-hover:text-m-bone/90 transition-colors duration-300">
+                  Libby passes her first exam
+                </h2>
+                <p className="text-[13.5px] leading-[1.7] text-m-bone/55 flex-1">
+                  Libby Otway, one of our apprentices, has passed her first exam, and she keeps picking up distinctions on her course. Well done, Libby.
+                </p>
+                <span className="font-semibold text-[13px] tracking-[0.01em] text-m-bone/65 group-hover:text-white transition-colors duration-300">
+                  See the post on LinkedIn →
+                </span>
+              </div>
+            </a>
+          </Reveal>
+          {/* Woodmarket House care home visit card. Team photo only, no residents. Visit 10 Dec, posted 11 Dec 2026 */}
+          <Reveal delay={60}>
+            <a
+              href="https://www.linkedin.com/posts/crsinsurancebrokers-christmaskindness-givingback-ugcPost-7537121615902461952-Ef1l/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="group relative flex flex-col h-full bg-m-ink-2 transition-colors duration-300 hover:bg-m-ink-3"
+              style={{ border: "1px solid rgba(255,255,255,0.08)" }}
+            >
+              <div
+                className="relative aspect-[16/9] overflow-hidden"
+                style={{ borderBottom: "1px solid rgba(255,255,255,0.08)" }}
+              >
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img
+                  src="/news/woodmarket-house-visit.jpg"
+                  alt="Gary Thompson as Santa and Kirstie Phillips as his elf, with the group at Woodmarket House care home in Lutterworth"
+                  className="absolute inset-0 w-full h-full object-cover object-center"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </div>
+              <div className="p-7 md:p-8 flex flex-col gap-5 flex-1">
+                <div className="font-semibold flex flex-wrap items-center justify-between gap-x-3 gap-y-1 text-[12px] tracking-[0.01em] text-m-bone/60 tnum">
+                  <span className="text-m-coral/80">Community</span>
+                  <span>11 Dec 2026</span>
+                </div>
+                <h2 className="font-display text-[21px] md:text-[23px] leading-[1.12] tracking-[-0.015em] text-white group-hover:text-m-bone/90 transition-colors duration-300">
+                  Santa visits Woodmarket House
+                </h2>
+                <p className="text-[13.5px] leading-[1.7] text-m-bone/55 flex-1">
+                  A few of us took presents to the residents of Woodmarket House care home in Lutterworth. Gary was Santa, with Kirstie and Andrei as his elves. Thank you to the staff for having us.
+                </p>
+                <span className="font-semibold text-[13px] tracking-[0.01em] text-m-bone/65 group-hover:text-white transition-colors duration-300">
+                  Watch the video on LinkedIn →
+                </span>
+              </div>
+            </a>
+          </Reveal>
+          {/* Christmas Jumper Day card. One selfie from the LinkedIn video, 10 Dec 2026 */}
+          <Reveal delay={120}>
+            <a
+              href="https://www.linkedin.com/posts/christmas-insurance-spreadingchristmascheer-ugcPost-7536816388829646850-3ggV/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="group relative flex flex-col h-full bg-m-ink-2 transition-colors duration-300 hover:bg-m-ink-3"
+              style={{ border: "1px solid rgba(255,255,255,0.08)" }}
+            >
+              <div
+                className="relative aspect-[16/9] overflow-hidden"
+                style={{ borderBottom: "1px solid rgba(255,255,255,0.08)" }}
+              >
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img
+                  src="/news/christmas-jumper-day.jpg"
+                  alt="One of the CRS team in a red Christmas jumper and headset, giving two thumbs up in the office"
+                  className="absolute inset-0 w-full h-full object-cover object-center"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </div>
+              <div className="p-7 md:p-8 flex flex-col gap-5 flex-1">
+                <div className="font-semibold flex flex-wrap items-center justify-between gap-x-3 gap-y-1 text-[12px] tracking-[0.01em] text-m-bone/60 tnum">
+                  <span className="text-m-coral/80">Team News</span>
+                  <span>10 Dec 2026</span>
+                </div>
+                <h2 className="font-display text-[21px] md:text-[23px] leading-[1.12] tracking-[-0.015em] text-white group-hover:text-m-bone/90 transition-colors duration-300">
+                  Christmas Jumper Day at CRS
+                </h2>
+                <p className="text-[13.5px] leading-[1.7] text-m-bone/55 flex-1">
+                  We had Christmas Jumper Day in the office, and the phones still got answered.
+                </p>
+                <span className="font-semibold text-[13px] tracking-[0.01em] text-m-bone/65 group-hover:text-white transition-colors duration-300">
+                  Watch the video on LinkedIn →
+                </span>
+              </div>
+            </a>
+          </Reveal>
+          {/* Julia Thornett client review card. Colour original of the LinkedIn photo, 7 Dec 2026 */}
+          <Reveal>
+            <a
+              href="https://www.linkedin.com/posts/crsinsurancebrokers-claimsmanagement-customerservice-share-7535675235141079040-imFA/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="group relative flex flex-col h-full bg-m-ink-2 transition-colors duration-300 hover:bg-m-ink-3"
+              style={{ border: "1px solid rgba(255,255,255,0.08)" }}
+            >
+              <div
+                className="relative aspect-[16/9] overflow-hidden"
+                style={{ borderBottom: "1px solid rgba(255,255,255,0.08)" }}
+              >
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img
+                  src="/news/julia-thornett-claims.jpg"
+                  alt="Julia Thornett, Claims Manager at CRS Insurance Brokers, at her desk"
+                  className="absolute inset-0 w-full h-full object-cover object-center"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </div>
+              <div className="p-7 md:p-8 flex flex-col gap-5 flex-1">
+                <div className="font-semibold flex flex-wrap items-center justify-between gap-x-3 gap-y-1 text-[12px] tracking-[0.01em] text-m-bone/60 tnum">
+                  <span className="text-m-coral/80">Team News</span>
+                  <span>7 Dec 2026</span>
+                </div>
+                <h2 className="font-display text-[21px] md:text-[23px] leading-[1.12] tracking-[-0.015em] text-white group-hover:text-m-bone/90 transition-colors duration-300">
+                  Another good word for Julia
+                </h2>
+                <p className="text-[13.5px] leading-[1.7] text-m-bone/55 flex-1">
+                  A client has left a review thanking Julia Thornett for answering every question &ldquo;promptly, professionally, and with great attention to detail&rdquo;.
+                </p>
+                <span className="font-semibold text-[13px] tracking-[0.01em] text-m-bone/65 group-hover:text-white transition-colors duration-300">
+                  Read the review on LinkedIn →
+                </span>
+              </div>
+            </a>
+          </Reveal>
+          {/* The Lighthouse Charity lunch card. Photo of the CRS group from the LinkedIn post, 4 Dec 2026 */}
+          <Reveal delay={60}>
+            <a
+              href="https://www.linkedin.com/posts/crsinsurancebrokers-lighthousecharity-constructionindustry-ugcPost-7534701813594255362-n_Im/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="group relative flex flex-col h-full bg-m-ink-2 transition-colors duration-300 hover:bg-m-ink-3"
+              style={{ border: "1px solid rgba(255,255,255,0.08)" }}
+            >
+              <div
+                className="relative aspect-[16/9] overflow-hidden"
+                style={{ borderBottom: "1px solid rgba(255,255,255,0.08)" }}
+              >
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img
+                  src="/news/lighthouse-charity-lunch-northampton.jpg"
+                  alt="The CRS group by the Christmas tree at The Lighthouse Charity lunch, Mercure Northampton"
+                  className="absolute inset-0 w-full h-full object-cover object-center"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </div>
+              <div className="p-7 md:p-8 flex flex-col gap-5 flex-1">
+                <div className="font-semibold flex flex-wrap items-center justify-between gap-x-3 gap-y-1 text-[12px] tracking-[0.01em] text-m-bone/60 tnum">
+                  <span className="text-m-coral/80">Community</span>
+                  <span>4 Dec 2026</span>
+                </div>
+                <h2 className="font-display text-[21px] md:text-[23px] leading-[1.12] tracking-[-0.015em] text-white group-hover:text-m-bone/90 transition-colors duration-300">
+                  Lunch for The Lighthouse Charity
+                </h2>
+                <p className="text-[13.5px] leading-[1.7] text-m-bone/55 flex-1">
+                  Some of the team went to The Lighthouse Charity&rsquo;s lunch at the Mercure in Northampton. The auctions helped raise a lot of money for construction workers and their families. Thanks to Ruth Beaney and the organisers.
+                </p>
+                <span className="font-semibold text-[13px] tracking-[0.01em] text-m-bone/65 group-hover:text-white transition-colors duration-300">
+                  See the photos on LinkedIn →
+                </span>
+              </div>
+            </a>
+          </Reveal>
+          {/* Santa's grotto card. Links to the LinkedIn video, 1 Dec 2026 */}
+          <Reveal delay={120}>
             <a
               href="https://www.linkedin.com/posts/christmasatcrs-teamcrs-festivefun-ugcPost-7533550885344387072-g-K_/"
               target="_blank"
