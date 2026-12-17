@@ -156,7 +156,7 @@ export function NewsStrip() {
               </div>
             </a>
           </Reveal>
-          {/* Christmas Jumper Day card. One selfie from the LinkedIn video, 10 Dec 2026 */}
+          {/* Christmas Jumper Day card. Selfie of two of the team from the LinkedIn video, 10 Dec 2026 */}
           <Reveal delay={120}>
             <a
               href="https://www.linkedin.com/posts/christmas-insurance-spreadingchristmascheer-ugcPost-7536816388829646850-3ggV/"
@@ -172,7 +172,7 @@ export function NewsStrip() {
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img
                   src="/news/christmas-jumper-day.jpg"
-                  alt="One of the CRS team in a red Christmas jumper and headset, giving two thumbs up in the office"
+                  alt="Two of the CRS team in matching red reindeer Christmas jumpers in the Lutterworth office"
                   className="absolute inset-0 w-full h-full object-cover object-center"
                   loading="lazy"
                   decoding="async"
